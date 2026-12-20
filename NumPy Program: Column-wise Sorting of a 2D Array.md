@@ -11,9 +11,20 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 4. **Store Result**: Store the sorted result in a new array.
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
-## 🧾 Program
-Add code here
+## 🧾 Program:
+```
+import numpy as np 
+a=np.array(eval(input())) 
+print("Given array") 
+print(end=" ") 
+print(a) 
+print() 
+print(np.sort(a,axis=0))
+```
 
-## Output
+## Output:
+<img width="758" height="340" alt="image" src="https://github.com/user-attachments/assets/40600615-917b-4dec-a6fa-a9825bfc4a10" />
 
-## Result
+
+## Result:
+Thus the python program for sorting each column in numpy has been implemented and executed successfully.
